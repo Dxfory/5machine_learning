@@ -1,6 +1,8 @@
-# 5-Model Rolling Ensemble for A-Share Stock Selection (JoinQuant)
+# A-share stock selection | Five models, one rolling forecast
 
-**JoinQuant research backtest, benchmark 399101.XSHE, initial capital ¥100,000, 2024-11-15 → 2025-11-15.**
+How should a forecast change when an individual model gets less reliable? This project retrains five models on rolling windows and updates their weights using prediction error and directional accuracy.
+
+**Research comparison on JoinQuant.** Both versions use 2024-11-15 to 2025-11-15, benchmark `399101.XSHE`, and ¥100,000 starting capital. Read the reported return alongside the maximum drawdown for each version.
 
 > **v2:** Sharpe **2.499**, return **70.90%**, annualized **73.56%**, excess **37.00%** against a benchmark return of **24.74%**, alpha **0.521**, beta **0.810**, max drawdown **20.11%**.
 >
