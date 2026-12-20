@@ -2,13 +2,9 @@
 
 How should a forecast change when an individual model gets less reliable? This project retrains five models on rolling windows and updates their weights using prediction error and directional accuracy.
 
-**Research comparison on JoinQuant.** Both versions use 2024-11-15 to 2025-11-15, benchmark `399101.XSHE`, and ¥100,000 starting capital. Read the reported return alongside the maximum drawdown for each version.
+**Research comparison on JoinQuant.** Both versions use 2024-11-15 to 2025-11-15, benchmark `399101.XSHE`, and ¥100,000 starting capital.
 
-> **v2:** Sharpe **2.499**, return **70.90%**, annualized **73.56%**, excess **37.00%** against a benchmark return of **24.74%**, alpha **0.521**, beta **0.810**, max drawdown **20.11%**.
->
-> **v1** on the same window: Sharpe **2.033**, return **58.49%**, annualized **60.69%**, excess **27.05%**, max drawdown **23.49%**.
->
-> v1 to v2 on one research window: Sharpe 2.033 to 2.499, return 58.49% to 70.90%, excess 27.05% to 37.00%, max drawdown 23.49% to 20.11%. Five-model rolling ensemble (LightGBM, XGBoost, SVR, Random Forest, Linear), about 79 factors, regime windows of 24 / 36 / 48 months, retrain every ~60 trading days (≈ quarterly), rebalance every 10 trading days, top 5 names.
+Five-model rolling ensemble (LightGBM, XGBoost, SVR, Random Forest, Linear), about 79 factors, regime windows of 24 / 36 / 48 months, retrain every ~60 trading days (≈ quarterly), rebalance every 10 trading days, top 5 names.
 
 The strategy runs on JoinQuant (`jqdata`, `jqfactor`). Screenshots: `v2.0.png`, `v1.0.png`. CI compiles `main.py` and `scripts/` with `python -m py_compile` and stays off JoinQuant credentials.
 
@@ -230,7 +226,7 @@ Rebalancing stays on a fixed 10-trading-day clock, so the research backtest meas
 
 # **7. Result on this research window**
 
-v1 to v2 on one research window: Sharpe **2.033** to **2.499**, return **58.49%** to **70.90%**, excess **27.05%** to **37.00%**, max drawdown **23.49%** to **20.11%**. Five-model rolling ensemble (LightGBM, XGBoost, SVR, Random Forest, Linear), about 79 factors, regime windows of 24 / 36 / 48 months, retrain every ~60 trading days (≈ quarterly), rebalance every 10 trading days, top 5 names, benchmark **399101.XSHE**, initial capital **¥100,000**.
+Five-model rolling ensemble (LightGBM, XGBoost, SVR, Random Forest, Linear), about 79 factors, regime windows of 24 / 36 / 48 months, retrain every ~60 trading days (≈ quarterly), rebalance every 10 trading days, top 5 names, benchmark **399101.XSHE**, initial capital **¥100,000**.
 
 The strategy runs on JoinQuant (`jqdata`, `jqfactor`).
 
